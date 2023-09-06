@@ -1,0 +1,33 @@
+From: Sophie Brun <sophie@offensive-security.com>
+Date: Mon, 9 Jan 2023 15:03:21 +0100
+Subject: Remove links in README
+
+---
+ README.md | 10 ----------
+ 1 file changed, 10 deletions(-)
+
+diff --git a/README.md b/README.md
+index 326b73d..f5df950 100644
+--- a/README.md
++++ b/README.md
+@@ -1,10 +1,3 @@
+-<p align="center">
+-  <img alt="Evilginx2 Logo" src="https://raw.githubusercontent.com/kgretzky/evilginx2/master/media/img/evilginx2-logo-512.png" height="160" />
+-  <p align="center">
+-    <img alt="Evilginx2 Title" src="https://raw.githubusercontent.com/kgretzky/evilginx2/master/media/img/evilginx2-title-black-512.png" height="60" />
+-  </p>
+-</p>
+-
+ # Evilginx 3.0
+ 
+ **Evilginx** is a man-in-the-middle attack framework used for phishing login credentials along with session cookies, which in turn allows to bypass 2-factor authentication protection.
+@@ -12,9 +5,6 @@
+ This tool is a successor to [Evilginx](https://github.com/kgretzky/evilginx), released in 2017, which used a custom version of nginx HTTP server to provide man-in-the-middle functionality to act as a proxy between a browser and phished website.
+ Present version is fully written in GO as a standalone application, which implements its own HTTP and DNS server, making it extremely easy to set up and use.
+ 
+-<p align="center">
+-  <img alt="Screenshot" src="https://raw.githubusercontent.com/kgretzky/evilginx2/master/media/img/screen.png" height="320" />
+-</p>
+ 
+ ## Disclaimer
+ 

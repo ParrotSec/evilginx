@@ -1,0 +1,2 @@
+Test-Command: evilginx2 -h
+Restrictions: superficial, allow-stderr
