@@ -1,3 +1,16 @@
+evilginx2 (3.3.0+ds1-0parrot1) echo-updates; urgency=medium
+
+  * New upstream version 3.3.0
+  * New dependency: certmagic (in vendor, since the version in debian is old)
+  * New dependency: blake3 (In vendor, since it's not in debian)
+  * New dependency: golang-github-go-resty-resty-dev
+  * New dependency: golang-go.uber-zap-dev
+  * New dependency: golang-github-libdns-libdns-dev
+  * New dependency: golang-github-mholt-acmez-dev
+  * New dependency: golang-github-klauspost-cpuid-dev
+
+ -- Maysec <maycon.cmoreira@protonmail.com>  Sun, 29 Mar 2026 11:41:44 +0000
+
 evilginx2 (3.2.0+ds1-0parrot1) lory; urgency=medium
 
   * Rebuild for Parrot 6.0.

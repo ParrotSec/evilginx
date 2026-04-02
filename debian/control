@@ -1,8 +1,9 @@
 Source: evilginx2
 Section: misc
 Priority: optional
-Maintainer: Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>
-Uploaders: Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>
+Maintainer: Parrot Team <team@parrotsec.org> 
+Uploaders: Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>,
+           Maysec <maycon.cmoreira@protonmail.com>
 Rules-Requires-Root: no
 Build-Depends:
  debhelper-compat (= 13),
@@ -12,7 +13,6 @@ Build-Depends:
  golang-github-fsnotify-fsnotify-dev,
  golang-github-gorilla-mux-dev,
  golang-vhost-dev,
- golang-github-caddyserver-certmagic-dev,
  golang-github-mattn-go-colorable-dev,
  golang-github-mattn-go-isatty-dev,
  golang-github-mitchellh-mapstructure-dev,
@@ -41,7 +41,21 @@ Build-Depends:
  golang-golang-x-sys-dev,
  golang-golang-x-text-dev,
  golang-gopkg-square-go-jose.v2-dev,
- golang-gopkg-yaml.v2-dev
+ golang-gopkg-yaml.v2-dev,
+# golang-github-caddyserver-certmagic-dev,
+ golang-github-go-resty-resty-dev,
+ golang-go.uber-zap-dev,
+ golang-github-libdns-libdns-dev,
+ golang-github-mholt-acmez-dev,
+ golang-github-klauspost-cpuid-dev,
+# Dependencies of vendored certmagic
+# golang-go.uber-zap-dev,
+# golang-github-miekg-dns-dev,
+# golang-github-libdns-libdns-dev,
+# golang-github-klauspost-cpuid-dev,
+# golang-github-mholt-acmez-dev,
+# golang-golang-x-crypto-dev,
+# golang-golang-x-net-dev
 Standards-Version: 4.6.2
 Homepage: https://github.com/kgretzky/evilginx2
 XS-Go-Import-Path: github.com/kgretzky/evilginx2
