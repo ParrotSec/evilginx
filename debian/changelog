@@ -1,3 +1,9 @@
+evilginx2 (3.3.0+ds1-0parrot2) echo; urgency=medium
+
+  * prepare for release
+
+ -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Tue, 14 Apr 2026 12:01:19 +0200
+
 evilginx2 (3.3.0+ds1-0parrot1) echo-updates; urgency=medium
 
   * New upstream version 3.3.0
